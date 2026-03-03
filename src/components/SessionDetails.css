@@ -1,0 +1,114 @@
+.sessions-container {
+    padding: var(--spacing-xl);
+}
+
+.sessions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.sessions-header h3 {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.logout-all-btn {
+    color: #ef4444;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 16px;
+    border-radius: var(--radius-md);
+    background: rgba(239, 68, 68, 0.1);
+    transition: all 0.2s ease;
+}
+
+.logout-all-btn:hover {
+    background: rgba(239, 68, 68, 0.2);
+}
+
+.sessions-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.session-item {
+    display: flex;
+    align-items: center;
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.session-item:last-child {
+    border-bottom: none;
+}
+
+.session-icon {
+    font-size: 2rem;
+    margin-right: var(--spacing-md);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-md);
+}
+
+.session-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.session-primary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.device-name {
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 1.05rem;
+}
+
+.browser-name {
+    color: var(--text-secondary);
+}
+
+.current-badge {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.session-secondary {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    display: flex;
+    gap: 8px;
+}
+
+.revoke-btn {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    padding: 8px 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--glass-border);
+    transition: all 0.2s ease;
+}
+
+.revoke-btn:hover {
+    border-color: #ef4444;
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+}
